@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "source": "binifilm",
-  "updatedAt": "2026-11-28T00:04:55+09:00",
+  "updatedAt": "2026-11-29T00:04:42+09:00",
   "blogOpenDate": "2025-04-14",
-  "totalPosts": 729,
+  "totalPosts": 731,
   "records": [
     {
       "date": "2026-11-16",
@@ -21,6 +21,14 @@
     }
   ],
   "posts": [
+    {
+      "date": "2026-11-28",
+      "count": 2,
+      "titles": [
+        "시골 일상ㅣ검은콩 털기 농사 체험",
+        "아산 카페ㅣ온양온천역 감성 카페 오아시스 포 어스"
+      ]
+    },
     {
       "date": "2026-11-27",
       "count": 2,
@@ -3212,6 +3220,16 @@
     }
   ],
   "postsList": [
+    {
+      "date": "2026-11-28",
+      "title": "아산 카페ㅣ온양온천역 감성 카페 오아시스 포 어스",
+      "link": "https://blog.naver.com/binifilm/224495969392"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "시골 일상ㅣ검은콩 털기 농사 체험",
+      "link": "https://blog.naver.com/binifilm/224495557867"
+    },
     {
       "date": "2026-11-27",
       "title": "베이글 스프레드 추천ㅣ어니언, 바질, 초코 함베이글 쌀크림 스프레드 후기",

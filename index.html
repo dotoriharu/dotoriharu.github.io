@@ -345,6 +345,104 @@
   .sheet .btn-row{margin-top:6px}
   .form-msg{font-size:11.5px;color:var(--down);font-weight:700;margin:-2px 0 8px;min-height:0}
 
+  /* ===== 비서실 (다람쥐 방) ===== */
+  .office-hero{
+    display:flex;align-items:center;gap:11px;
+    background:linear-gradient(135deg,#FFFBEC 0%,#F2FBF5 100%);
+    border:2px solid #FFF7E2;border-radius:22px;padding:11px 13px;margin-bottom:12px;
+    box-shadow:var(--shadow-sm);
+  }
+  .office-ava{
+    width:48px;height:48px;flex:0 0 48px;border-radius:16px;object-fit:cover;object-position:50% 42%;
+    background:#FFFDF5;border:2px solid #FFF9EC;box-shadow:0 3px 9px rgba(92,75,59,.12);
+  }
+  .office-hero .oh-txt{min-width:0}
+  .office-hero b{display:block;font-family:var(--font-cute);font-size:13.2px;font-weight:800;letter-spacing:-.45px;color:#5B6E52;line-height:1.4;word-break:keep-all}
+  .office-hero span{display:block;font-size:11px;color:#9AA791;margin-top:2px;letter-spacing:-.15px}
+  .room-card{padding:11px 11px 10px;overflow:hidden}
+  .room-wrap{position:relative;border-radius:19px;overflow:hidden;background:#FFF6DA;line-height:0;
+    box-shadow:inset 0 0 0 2px rgba(255,255,255,.6)}
+  .room-img{width:100%;height:auto;display:block}
+  .pin{position:absolute;width:28px;height:28px;margin:-14px 0 0 -14px;padding:0;line-height:1;z-index:2}
+  .pin .dot{position:absolute;left:6.5px;top:6.5px;width:15px;height:15px;border-radius:50%;
+    background:#FFFDF5;border:2.5px solid var(--pin,#E8A45C);box-shadow:0 2px 7px rgba(92,75,59,.32);transition:transform .14s}
+  .pin .dot::after{content:'';position:absolute;left:-3px;top:-3px;right:-3px;bottom:-3px;border-radius:50%;
+    border:2px solid var(--pin,#E8A45C);opacity:.6;animation:pinPulse 2.6s ease-out infinite}
+  .pin:nth-of-type(2) .dot::after{animation-delay:.45s}
+  .pin:nth-of-type(3) .dot::after{animation-delay:.9s}
+  .pin:nth-of-type(4) .dot::after{animation-delay:1.35s}
+  .pin:nth-of-type(5) .dot::after{animation-delay:1.8s}
+  @keyframes pinPulse{0%{transform:scale(.65);opacity:.7}70%{transform:scale(2.1);opacity:0}100%{transform:scale(2.1);opacity:0}}
+  .pin .lbl{position:absolute;left:50%;top:25px;transform:translateX(-50%);
+    font-size:8.6px;font-weight:800;letter-spacing:-.2px;color:#6B5740;white-space:nowrap;
+    background:rgba(255,253,244,.9);border:1.5px solid rgba(255,255,255,.92);
+    padding:2.5px 6px;border-radius:999px;box-shadow:0 2px 7px rgba(92,75,59,.16);
+    -webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px)}
+  .pin.up .lbl{top:auto;bottom:25px}
+  .pin:active .dot{transform:scale(.88)}
+  .room-foot{display:flex;align-items:center;justify-content:center;gap:4px;margin-top:8px;
+    font-size:10.5px;color:#A4977F;font-weight:700;letter-spacing:-.15px}
+
+  /* 비서실 시트 */
+  .off-head{display:flex;align-items:center;gap:10px;margin-bottom:13px}
+  .off-head .em{width:40px;height:40px;flex:0 0 40px;border-radius:14px;display:flex;align-items:center;justify-content:center;
+    font-size:20px;line-height:1;background:var(--mint-soft);border:2px solid #F4FCF8}
+  .off-head h2{font-size:16px;margin:0;font-family:var(--font-cute);letter-spacing:-.45px;line-height:1.3}
+  .off-head p{font-size:10.8px;color:var(--muted);margin-top:1px;letter-spacing:-.1px}
+  .wx-row{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+  .wx-card{border-radius:20px;padding:12px;display:flex;flex-direction:column;gap:2px;
+    border:2px solid #F5FCF8;background:linear-gradient(160deg,#F2FBF6,#E7F7EF);min-width:0}
+  .wx-card.nhatrang{background:linear-gradient(160deg,#FFF9E9,#FFF1D9);border-color:#FFF8E7}
+  .wc-city{font-size:11px;font-weight:800;color:#8B8064;letter-spacing:-.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .wc-main{display:flex;align-items:center;gap:4px;margin-top:2px}
+  .wc-emo{font-size:19px;line-height:1}
+  .wc-temp{font-family:var(--font-display);font-size:24px;font-weight:700;color:#4D6152;line-height:1.05;font-variant-numeric:tabular-nums}
+  .wc-temp small{font-size:12px;font-weight:700;margin-left:1px}
+  .wc-desc{font-size:10.4px;font-weight:700;color:#7E8A74;letter-spacing:-.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .wc-rain{font-size:10px;font-weight:800;color:#7AA9C4}
+  .wc-load{font-size:10.5px;color:#A9A08D;font-weight:700;margin-top:8px}
+  .wx-foot{font-size:10px;color:var(--muted);font-weight:700;text-align:center;margin:9px 0 2px}
+
+  .off-stats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .off-stat{border-radius:18px;padding:11px 12px;background:var(--mint-soft);border:2px solid #F5FCF8;min-width:0}
+  .off-stat.butter{background:var(--butter-soft);border-color:#FFFBEC}
+  .off-stat.peach{background:var(--peach-soft);border-color:#FFF6F2}
+  .off-stat.cream{background:#F9F3E8;border-color:#FEFAF3}
+  .off-stat .k{display:block;font-size:10px;font-weight:800;color:#94897A;letter-spacing:-.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .off-stat .v{display:block;font-size:19px;font-weight:900;color:#54473A;letter-spacing:-.7px;font-variant-numeric:tabular-nums;line-height:1.3}
+  .off-stat .v small{font-size:10px;font-weight:700;color:#9C8F7D;margin-left:1px}
+
+  .off-add{display:flex;gap:7px;margin-bottom:10px}
+  .off-add input{flex:1;min-width:0;padding:11px 12px;border:2px solid var(--line);border-radius:14px;background:#FFFEF9;
+    font-size:15px;color:var(--ink);outline:none;transition:.15s}
+  .off-add input:focus{border-color:var(--mint);box-shadow:0 0 0 3px rgba(138,216,181,.18);background:#fff}
+  .todo-row{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1.5px dashed #F4EEDF}
+  .todo-row:last-child{border-bottom:0}
+  .todo-row .box{flex:0 0 21px;width:21px;height:21px;border-radius:8px;border:2px solid #E3D6C0;background:#FFFEF9;
+    display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px;transition:.15s}
+  .todo-row.done .box{background:var(--mint);border-color:var(--mint-deep);color:#2F5B49}
+  .todo-row .lab{flex:1;min-width:0;font-size:12.8px;color:#6B5A4A;line-height:1.45;word-break:break-all;letter-spacing:-.2px}
+  .todo-row.done .lab{color:#B8AA99;text-decoration:line-through;text-decoration-color:#E4D8C6}
+  .todo-del{flex:0 0 26px;width:26px;height:26px;border-radius:9px;background:#F7F2E7;color:#B4A794;font-size:11px;font-weight:800;
+    display:flex;align-items:center;justify-content:center;line-height:1}
+  .off-mini{display:flex;gap:8px}
+  .off-mini>div{flex:1;text-align:center;background:#FCF8EF;border:2px solid #FAF4E7;border-radius:16px;padding:8px 4px;min-width:0}
+  .off-mini span{display:block;font-size:9.6px;font-weight:800;color:#9E9180;letter-spacing:-.2px}
+  .off-mini b{display:block;font-size:15px;font-weight:900;color:#5C4B3B;font-variant-numeric:tabular-nums;margin-top:1px}
+
+  .dday-box{border-radius:22px;padding:14px 13px;text-align:center;background:linear-gradient(150deg,#FFF9E4,#F1FBF5);
+    border:2px solid #FFF8E6;margin-bottom:12px}
+  .dd-label{display:block;font-family:var(--font-display);font-size:30px;font-weight:700;color:#E0913F;letter-spacing:-1px;line-height:1.15;font-variant-numeric:tabular-nums}
+  .dd-title{display:block;font-size:13px;font-weight:800;color:#5C4B3B;margin-top:2px;letter-spacing:-.3px}
+  .dd-date{display:block;font-size:10.5px;color:#A3927E;font-weight:700;margin-top:2px}
+
+  .off-char{display:block;width:100%;max-width:200px;margin:0 auto 10px;border-radius:26px}
+  .off-quote{background:var(--butter-soft);border:2px dashed #F0E0B2;border-radius:20px;padding:12px 14px;
+    font-size:12.8px;line-height:1.65;color:#7A6547;font-weight:700;letter-spacing:-.2px;word-break:keep-all}
+  .off-idea{margin-top:10px;background:#F3FBF6;border:2px solid #EAF7F0;border-radius:20px;padding:12px 14px}
+  .off-idea .k{display:flex;align-items:center;gap:5px;font-size:10.5px;font-weight:800;color:#4E9078;letter-spacing:-.2px}
+  .off-idea p{margin-top:4px;font-size:12.6px;line-height:1.6;color:#5E6E60;font-weight:700;letter-spacing:-.2px;word-break:keep-all}
+
   /* ===== tabbar ===== */
   .tabbar{
     position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));
@@ -362,6 +460,10 @@
   .tab-btn .ic{width:19px;height:19px}
   .tab-btn.is-active{color:#3F7C64;background:var(--mint-soft)}
   .tab-btn:active{transform:scale(.97)}
+  /* 5탭(비서실·성장·포스팅·체험단·재활용) — 375px 폭에서도 줄바꿈 없이 */
+  .tabbar-inner{gap:1px}
+  .tab-btn{font-size:9.8px;gap:2px;letter-spacing:-.45px;padding:0 1px;white-space:nowrap;min-width:0}
+  .tab-btn .ic{width:17.5px;height:17.5px}
 
   /* ===== misc ===== */
   .divider{height:1.5px;background:var(--line);margin:14px 0;border-radius:9px}
@@ -867,8 +969,30 @@
   </header>
 
   <main>
+    <!-- ================= TAB 0 : 비서실 ================= -->
+    <section id="panel-office" class="panel">
+      <div class="office-hero">
+        <img class="office-ava" src="squirrel-char.png" alt="다람쥐 비서" decoding="async">
+        <div class="oh-txt">
+          <b>도토리하루, 오늘의 비서실이에요 🐿️</b>
+          <span>방 안의 소품을 누르면 한눈에 열려요</span>
+        </div>
+      </div>
+      <div class="card room-card">
+        <div class="room-wrap">
+          <img class="room-img" src="squirrel-room.png" alt="다람쥐 비서실 방" decoding="async" fetchpriority="high">
+          <button class="pin" data-pin="weather" style="left:25.2%;top:29%;--pin:#7FC8E8" aria-label="창문 · 날씨"><span class="dot"></span><span class="lbl">창문 · 날씨</span></button>
+          <button class="pin up" data-pin="monitor" style="left:57.8%;top:34.6%;--pin:#7ED0A9" aria-label="모니터 · 지수"><span class="dot"></span><span class="lbl">모니터 · 지수</span></button>
+          <button class="pin" data-pin="mail" style="left:84.4%;top:45.4%;--pin:#F2A08F" aria-label="편지함 · 할 일"><span class="dot"></span><span class="lbl" id="pinMailLbl">편지함 · 할 일</span></button>
+          <button class="pin" data-pin="trip" style="left:82%;top:66.6%;--pin:#94C77E" aria-label="캐리어 · 여행"><span class="dot"></span><span class="lbl" id="pinTripLbl">캐리어 · 여행</span></button>
+          <button class="pin" data-pin="squirrel" style="left:44.2%;top:67.4%;--pin:#E0B24C" aria-label="다람쥐 · 한마디"><span class="dot"></span><span class="lbl">다람쥐 · 한마디</span></button>
+        </div>
+        <div class="room-foot"><svg class="ic ic-xs"><use href="#i-sparkle"></use></svg>소품을 누르면 오늘의 정보가 열려요</div>
+      </div>
+    </section>
+
     <!-- ================= TAB 1 : 성장 ================= -->
-    <section id="panel-growth" class="panel">
+    <section id="panel-growth" class="panel" hidden>
       <div class="tab-head">
         <span class="th-ic"><svg class="ic"><use href="#i-trend"></use></svg></span>
         <div class="th-txt">
@@ -1475,12 +1599,13 @@
   </main>
 
   <p class="foot-sprout"><svg class="ic"><use href="#i-sprout"></use></svg></p>
-  <p class="footer-note">도토리하루 매니저 v1.5 · 기록은 이 기기 브라우저에만 저장돼요</p>
+  <p class="footer-note">도토리하루 매니저 v1.6 · 기록은 이 기기 브라우저에만 저장돼요</p>
 </div>
 
 <nav class="tabbar">
   <div class="tabbar-inner">
-    <button class="tab-btn is-active" data-tab="growth"><svg class="ic"><use href="#i-trend"></use></svg>성장</button>
+    <button class="tab-btn is-active" data-tab="office"><svg class="ic"><use href="#i-acorn"></use></svg>비서실</button>
+    <button class="tab-btn" data-tab="growth"><svg class="ic"><use href="#i-trend"></use></svg>성장</button>
     <button class="tab-btn" data-tab="posting"><svg class="ic"><use href="#i-pencil"></use></svg>포스팅</button>
     <button class="tab-btn" data-tab="collab"><svg class="ic"><use href="#i-leaf"></use></svg>체험단</button>
     <button class="tab-btn" data-tab="reuse"><svg class="ic"><use href="#i-remake"></use></svg>재활용</button>
@@ -1570,6 +1695,11 @@
     <p class="lock-err" id="lockErr"></p>
     <p class="lock-hint">PIN을 잊으셨다면 이 브라우저의 사이트 데이터를 지워야 풀려요<br>(그때 기록도 함께 지워집니다)</p>
   </div>
+</div>
+
+<div class="sheet" id="officeSheet" role="dialog" aria-modal="true" aria-labelledby="officeSheetTitle">
+  <div class="grab"></div>
+  <div id="officeSheetBody"></div>
 </div>
 
 <div class="toast" id="toast"></div>
@@ -2028,6 +2158,8 @@
     sheet.classList.remove('open');
     $('#daySheet').classList.remove('open');
     $('#lockSheet').classList.remove('open');
+    const offSheet = $('#officeSheet');
+    if (offSheet) offSheet.classList.remove('open');
     backdrop.classList.remove('open');
     document.body.classList.remove('sheet-open');
     editingId = null;
@@ -2336,6 +2468,7 @@
         };
       }).filter(Boolean);
 
+      AUTO.totalPosts = pickNum(data.totalPosts, data.totalPost, data.postCount, data.total) || 0;
       AUTO.updatedAt = String(data.updatedAt || data.updated_at || '');
       ok = true;
     } catch (err) {
@@ -5266,11 +5399,372 @@
     }
   });
 
+  /* ================= 비서실 (다람쥐 방) ================= */
+  const OFF_K = { todo: 'dotori.office.todo.v1', trip: 'dotori.office.trip.v1', prep: 'dotori.office.prep.v1' };
+  const PREP_ITEMS = [
+    { id: 'passport', t: '여권 · 신분증 (유효기간 6개월 이상)' },
+    { id: 'ticket',   t: '항공권 · 숙소 확정서 캡처해 두기' },
+    { id: 'esim',     t: 'eSIM · 유심 준비 (개통 QR 저장)' },
+    { id: 'card',     t: '트래블카드 · 해외결제 카드' },
+    { id: 'insur',    t: '여행자보험 가입 증서' },
+    { id: 'cash',     t: '현금 환전 (소액 동)' },
+    { id: 'grab',     t: '그랩 · 번역 앱 설치' },
+    { id: 'charge',   t: '보조배터리 · 충전기 · 220V 어댑터' },
+    { id: 'meds',     t: '상비약 · 모기 기피제 · 선크림' },
+    { id: 'bag',      t: '캐리어 무게 · 기내 반입 액체 확인' }
+  ];
+  const OFF_SAY = [
+    '성빈 님, 오늘도 한 편씩 쌓이고 있어요. 조급해하지 않아도 돼요 🌰',
+    '검색 유입은 결국 꾸준함이 이겨요. 오늘 한 편이면 충분해요!',
+    '블로그는 성빈 님의 자산이에요. 천천히, 오래 가요 🐿️',
+    '잘 쓰는 것보다 계속 쓰는 게 더 세요. 성빈 님은 이미 증명했잖아요 ✨',
+    '오늘 하나만 해도 이번 주가 달라져요. 같이 해봐요 🌱',
+    '쉬는 날엔 쉬어도 괜찮아요. 대신 다음 글은 더 반짝일 거예요 🍃',
+    '성빈 님의 하루가 곧 콘텐츠예요. 오늘 뭐가 제일 재밌었나요?'
+  ];
+  const OFF_IDEA = [
+    '이번 주 다녀온 동네 카페 한 곳 — 가격 · 주차 · 콘센트까지 정리해 보기',
+    '오늘 유입 키워드 하나 골라서 그 키워드로 짧은 글 한 편 쓰기',
+    '겨울 옷장 정리하며 산 소품 후기 (다이소 · 무인양품 같은 생활용품)',
+    '여행 준비물 체크리스트를 글로 만들면 검색 유입이 꾸준히 들어와요',
+    '집에서 10분 걸리는 레시피 하나 — 과정 사진 5장으로 정리',
+    '이번 달 결산: 방문자 · 이웃 · 인스타 변화를 표로 정리한 회고 글',
+    '좋아하는 책 한 권에서 밑줄 친 문장 3개와 내 생각 한 단락'
+  ];
+  const WEATHER_PLACES = [
+    { id: 'asan', name: '아산 (집)', lat: 36.78, lon: 127.00, tz: 'Asia/Seoul' },
+    { id: 'nhatrang', name: '나트랑', lat: 12.24, lon: 109.19, tz: 'Asia/Ho_Chi_Minh' }
+  ];
+  const WMO = {
+    0: ['☀️','맑음'], 1: ['🌤️','대체로 맑음'], 2: ['⛅','구름 조금'], 3: ['☁️','흐림'],
+    45: ['🌫️','안개'], 48: ['🌫️','안개'],
+    51: ['🌦️','약한 이슬비'], 53: ['🌦️','이슬비'], 55: ['🌧️','진한 이슬비'],
+    56: ['🌧️','어는 이슬비'], 57: ['🌧️','어는 이슬비'],
+    61: ['🌦️','약한 비'], 63: ['🌧️','비'], 65: ['🌧️','강한 비'],
+    66: ['🌧️','어는 비'], 67: ['🌧️','어는 비'],
+    71: ['🌨️','약한 눈'], 73: ['🌨️','눈'], 75: ['❄️','많은 눈'], 77: ['🌨️','싸락눈'],
+    80: ['🌦️','약한 소나기'], 81: ['🌧️','소나기'], 82: ['⛈️','강한 소나기'],
+    85: ['🌨️','소낙눈'], 86: ['❄️','소낙눈'],
+    95: ['⛈️','천둥번개'], 96: ['⛈️','천둥번개 · 우박'], 99: ['⛈️','천둥번개 · 우박']
+  };
+  const wmoOf = c => WMO[c] || ['🌡️','날씨 정보'];
+
+  let offTodo = readLS(OFF_K.todo, []);
+  if (!Array.isArray(offTodo)) offTodo = [];
+  offTodo = offTodo.filter(t => t && String(t.text || '').trim())
+    .map(t => ({ id: String(t.id || uid()), text: String(t.text).trim(), done: !!t.done }));
+
+  let offTrip = readLS(OFF_K.trip, null);
+  if (!offTrip || typeof offTrip !== 'object') offTrip = {};
+  offTrip = {
+    title: String(offTrip.title || '나트랑 여행').slice(0, 30) || '나트랑 여행',
+    date: /^\d{4}-\d{2}-\d{2}$/.test(String(offTrip.date || '')) ? String(offTrip.date) : '2026-12-05'
+  };
+
+  let offPrep = readLS(OFF_K.prep, []);
+  if (!Array.isArray(offPrep)) offPrep = [];
+
+  let offPin = '';
+  const offDay = Math.floor((new Date(TODAY + 'T00:00:00') - new Date(new Date().getFullYear(), 0, 0)) / 86400000);
+  let offSayIdx = offDay % OFF_SAY.length;
+  let offIdeaIdx = offDay % OFF_IDEA.length;
+  let wxCache = { at: 0, rows: null };
+
+  const offSaveTodo = () => writeLS(OFF_K.todo, offTodo);
+
+  function ddayInfo(){
+    const t0 = new Date(TODAY + 'T00:00:00');
+    const t1 = /^\d{4}-\d{2}-\d{2}$/.test(offTrip.date) ? new Date(offTrip.date + 'T00:00:00') : null;
+    const diff = t1 ? Math.round((t1 - t0) / 86400000) : null;
+    let label = 'D-day';
+    if (diff === null) label = '날짜 미정';
+    else if (diff > 0) label = 'D-' + diff;
+    else if (diff === 0) label = 'D-DAY';
+    else label = 'D+' + Math.abs(diff);
+    return { diff: diff, label: label };
+  }
+
+  function renderOfficeLabels(){
+    const left = offTodo.filter(t => !t.done).length;
+    const ml = $('#pinMailLbl');
+    if (ml) ml.textContent = left ? '편지함 · 할 일 ' + left : '편지함 · 할 일';
+    const tl = $('#pinTripLbl');
+    if (tl) tl.textContent = '캐리어 · ' + ddayInfo().label;
+  }
+
+  function officeHead(emo, title, sub){
+    return '<div class="off-head"><span class="em">' + emo + '</span>' +
+      '<div><h2 id="officeSheetTitle">' + title + '</h2><p>' + sub + '</p></div></div>';
+  }
+
+  function wxUrl(p){
+    return 'https://api.open-meteo.com/v1/forecast?latitude=' + p.lat + '&longitude=' + p.lon +
+      '&current=temperature_2m,weather_code' +
+      '&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max' +
+      '&timezone=' + encodeURIComponent(p.tz) + '&forecast_days=1';
+  }
+
+  function viewWeather(){
+    return officeHead('🪟','창문 · 오늘 날씨','아산과 나트랑, 지금 날씨를 확인해요') +
+      '<div class="wx-row">' + WEATHER_PLACES.map(p =>
+        '<div class="wx-card ' + p.id + '" id="wx-' + p.id + '">' +
+          '<span class="wc-city">' + p.name + '</span>' +
+          '<span class="wc-load">불러오는 중…</span>' +
+        '</div>').join('') + '</div>' +
+      '<div class="wx-foot" id="wxFoot"></div>' +
+      '<button class="btn btn-ghost btn-sm btn-block" data-off="wx-refresh" style="margin-top:6px">날씨 새로고침</button>' +
+      '<p class="hint" style="margin-top:9px">Open-Meteo 공개 예보를 그때그때 받아 와요 · 10분 동안은 받아 둔 값을 써요</p>';
+  }
+
+  function paintWeather(rows){
+    const pad = n => (n < 10 ? '0' : '') + n;
+    rows.forEach(r => {
+      const el = $('#wx-' + r.p.id);
+      if (!el) return;
+      const j = r.j || {};
+      const cur = j.current || {};
+      const d = j.daily || {};
+      const code = (cur.weather_code !== undefined && cur.weather_code !== null) ? cur.weather_code : (d.weather_code || [])[0];
+      const w = wmoOf(code);
+      const t = cur.temperature_2m;
+      const tmax = (d.temperature_2m_max || [])[0];
+      const tmin = (d.temperature_2m_min || [])[0];
+      const rain = (d.precipitation_probability_max || [])[0];
+      el.innerHTML =
+        '<span class="wc-city">' + r.p.name + '</span>' +
+        '<div class="wc-main"><span class="wc-emo">' + w[0] + '</span>' +
+          '<span class="wc-temp">' + (t === null || t === undefined ? '–' : Math.round(t)) + '<small>°</small></span></div>' +
+        '<span class="wc-desc">' + w[1] + (tmax !== undefined ? ' · ' + Math.round(tmax) + '°/' + Math.round(tmin) + '°' : '') + '</span>' +
+        (rain !== undefined && rain !== null ? '<span class="wc-rain">강수 ' + Math.round(rain) + '%</span>' : '');
+    });
+    const foot = $('#wxFoot');
+    if (foot) {
+      const now = new Date();
+      foot.textContent = '지금 ' + pad(now.getHours()) + ':' + pad(now.getMinutes()) + ' 기준';
+    }
+  }
+
+  async function loadWeather(force){
+    if (!force && wxCache.rows && Date.now() - wxCache.at < 600000) { paintWeather(wxCache.rows); return; }
+    try {
+      const rows = await Promise.all(WEATHER_PLACES.map(async p => {
+        const res = await fetch(wxUrl(p), { cache: 'no-store' });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return { p: p, j: await res.json() };
+      }));
+      wxCache = { at: Date.now(), rows: rows };
+      paintWeather(rows);
+    } catch (e) {
+      WEATHER_PLACES.forEach(p => {
+        const el = $('#wx-' + p.id);
+        if (el) el.innerHTML = '<span class="wc-city">' + p.name + '</span><span class="wc-load">지금은 못 받았어요</span>';
+      });
+      const foot = $('#wxFoot');
+      if (foot) foot.textContent = '연결을 확인하고 새로고침을 눌러 주세요';
+    }
+  }
+
+  function viewMonitor(){
+    const st = hallStats();
+    const recs = AUTO.records.slice().sort((a, b) => String(a.date).localeCompare(String(b.date)));
+    const last = recs.length ? recs[recs.length - 1] : null;
+    const total = num(AUTO.totalPosts) || (st ? st.total : 0);
+    const streak = st ? st.now : 0;
+    const cell = (cls, k, v, u) => '<div class="off-stat ' + cls + '"><span class="k">' + k + '</span>' +
+      '<span class="v">' + v + (u ? '<small>' + u + '</small>' : '') + '</span></div>';
+    return officeHead('💻','모니터 · 블로그 지수','자동 기록에서 방금 읽어 왔어요') +
+      '<div class="off-stats">' +
+        cell('butter', '총 발행 글', fmt(total), '편') +
+        cell('mint', '연속 포스팅', streak ? fmt(streak) : '–', streak ? '일' : '') +
+        cell('peach', '블로그 방문자', last && last.blog != null ? fmt(last.blog) : '–', '명') +
+        cell('cream', '블로그 이웃', last && last.neighbor != null ? fmt(last.neighbor) : '–', '명') +
+        cell('mint', '인스타 팔로워', last && last.insta != null ? fmt(last.insta) : '–', '명') +
+        cell('cream', '기록 기준', last ? shortDate(last.date) : '–', '') +
+      '</div>' +
+      '<p class="hint" style="margin-top:10px">' +
+        (AUTO.ok ? '변화는 매일 밤 12시에 자동으로 쌓여요.' : '자동 기록을 아직 못 불러왔어요 · 성장 탭에서 새로고침해 보세요.') +
+      '</p>' +
+      '<button class="btn btn-mint btn-block" data-off="goto" data-tab="growth" style="margin-top:12px">성장 탭 바로가기</button>';
+  }
+
+  function viewMail(){
+    const total = offTodo.length;
+    const done = offTodo.filter(t => t.done).length;
+    const left = total - done;
+    const sp = Array.isArray(sponsors) ? sponsors : [];
+    const ing = sp.filter(s => s.status === '진행중').length;
+    const fin = sp.filter(s => s.status === '리뷰완료').length;
+    const rows = total
+      ? offTodo.map(t =>
+          '<div class="todo-row' + (t.done ? ' done' : '') + '" data-todo="' + t.id + '">' +
+            '<span class="box">' + (t.done ? '✓' : '') + '</span>' +
+            '<span class="lab">' + escapeHtml(t.text) + '</span>' +
+            '<button class="todo-del" data-off="todo-del" data-id="' + t.id + '" aria-label="할 일 지우기">✕</button>' +
+          '</div>').join('')
+      : '<div class="empty">오늘 할 일이 아직 없어요<br>한 줄 적어 두면 여기서 바로 체크해요</div>';
+    return officeHead('💌','편지함 · 오늘 할 일','체크도 삭제도 이 기기에만 남아요') +
+      '<div class="off-add"><input type="text" id="offTodoInput" maxlength="60" placeholder="예: 오늘 쓸 글 초안 잡기" autocomplete="off">' +
+        '<button class="btn btn-mint btn-sm" data-off="todo-add">추가</button></div>' +
+      (total ? '<div class="progress"><div class="bar"><i style="width:' + Math.round(done / total * 100) + '%"></i></div>' +
+        '<span>' + done + '/' + total + ' 완료</span></div>' : '') +
+      rows +
+      '<div class="divider"></div>' +
+      '<div class="off-mini">' +
+        '<div><span>협찬 기록</span><b>' + sp.length + '</b></div>' +
+        '<div><span>진행중</span><b>' + ing + '</b></div>' +
+        '<div><span>리뷰완료</span><b>' + fin + '</b></div>' +
+      '</div>' +
+      '<button class="btn btn-mint btn-block" data-off="goto" data-tab="collab" style="margin-top:12px">체험단 탭 바로가기</button>';
+  }
+
+  function viewTrip(){
+    const dd = ddayInfo();
+    const done = offPrep.filter(id => PREP_ITEMS.some(p => p.id === id)).length;
+    const dayName = WEEKDAYS[new Date(offTrip.date + 'T00:00:00').getDay()];
+    const rows = PREP_ITEMS.map(p => {
+      const on = offPrep.indexOf(p.id) >= 0;
+      return '<div class="check-item' + (on ? ' done' : '') + '" data-prep="' + p.id + '">' +
+        '<span class="box">' + (on ? '✓' : '') + '</span><span class="lab">' + p.t + '</span></div>';
+    }).join('');
+    return officeHead('🧳','캐리어 · 여행 준비', offTrip.title + ' · 휴대폰에만 저장돼요') +
+      '<div class="dday-box"><span class="dd-label">' + dd.label + '</span>' +
+        '<b class="dd-title">' + escapeHtml(offTrip.title) + '</b>' +
+        '<span class="dd-date">' + dateLabel(offTrip.date) + ' ' + dayName + '요일</span></div>' +
+      '<div class="two-col" style="margin-bottom:9px">' +
+        '<div class="field" style="margin:0"><label for="offTripTitle">여행 이름</label>' +
+          '<input type="text" id="offTripTitle" maxlength="30" value="' + escapeHtml(offTrip.title) + '"></div>' +
+        '<div class="field" style="margin:0"><label for="offTripDate">출발일</label>' +
+          '<input type="date" id="offTripDate" value="' + offTrip.date + '"></div>' +
+      '</div>' +
+      '<button class="btn btn-butter btn-sm btn-block" data-off="trip-save" style="margin-bottom:4px">D-day 저장</button>' +
+      '<div class="divider"></div>' +
+      '<div class="progress"><div class="bar"><i style="width:' + Math.round(done / PREP_ITEMS.length * 100) + '%"></i></div>' +
+        '<span>' + done + '/' + PREP_ITEMS.length + ' 준비</span></div>' +
+      rows +
+      '<button class="btn btn-ghost btn-block" data-off="goto" data-tab="reuse" style="margin-top:10px">재활용 탭 바로가기</button>';
+  }
+
+  function viewSquirrel(){
+    const say = OFF_SAY[offSayIdx % OFF_SAY.length];
+    const idea = OFF_IDEA[offIdeaIdx % OFF_IDEA.length];
+    const done = offTodo.filter(t => t.done).length;
+    return officeHead('🐿️','다람쥐의 한마디','오늘의 응원과 글감을 챙겨 왔어요') +
+      '<img class="off-char" src="squirrel-char.png" alt="노란 가디건 다람쥐" decoding="async">' +
+      '<div class="off-quote">' + say + '</div>' +
+      '<div class="off-idea"><span class="k"><svg class="ic ic-xs"><use href="#i-bulb"></use></svg>오늘의 글감</span>' +
+        '<p>' + idea + '</p></div>' +
+      '<p class="hint" style="margin-top:10px">오늘 할 일 ' + done + '/' + offTodo.length + ' 완료 · ' + ddayInfo().label + ' ' + escapeHtml(offTrip.title) + '</p>' +
+      '<div class="btn-row" style="margin-top:10px">' +
+        '<button class="btn btn-ghost btn-sm" data-off="shuffle">다른 한마디</button>' +
+        '<button class="btn btn-mint btn-sm" data-off="goto" data-tab="posting">포스팅 탭</button>' +
+      '</div>';
+  }
+
+  function renderOfficeInner(){
+    const body = $('#officeSheetBody');
+    if (!body) return;
+    if (offPin === 'weather') { body.innerHTML = viewWeather(); loadWeather(false); }
+    else if (offPin === 'monitor') body.innerHTML = viewMonitor();
+    else if (offPin === 'mail') body.innerHTML = viewMail();
+    else if (offPin === 'trip') body.innerHTML = viewTrip();
+    else body.innerHTML = viewSquirrel();
+  }
+
+  function openOffice(pin){
+    offPin = pin || 'squirrel';
+    renderOfficeInner();
+    $('#officeSheet').classList.add('open');
+    backdrop.classList.add('open');
+    document.body.classList.add('sheet-open');
+  }
+
+  function offAddTodo(){
+    const input = $('#offTodoInput');
+    if (!input) return;
+    const text = String(input.value || '').trim().slice(0, 60);
+    if (!text) { input.focus(); return; }
+    offTodo.push({ id: uid(), text: text, done: false });
+    offSaveTodo();
+    renderOfficeInner();
+    renderOfficeLabels();
+    markSaved();
+    toast('할 일을 담았어요');
+    const again = $('#offTodoInput');
+    if (again) again.focus();
+  }
+
+  function offToggleTodo(id){
+    const t = offTodo.find(x => x.id === id);
+    if (!t) return;
+    t.done = !t.done;
+    offSaveTodo();
+    renderOfficeInner();
+    renderOfficeLabels();
+    markSaved();
+  }
+
+  function offTogglePrep(id){
+    const i = offPrep.indexOf(id);
+    if (i >= 0) offPrep.splice(i, 1); else offPrep.push(id);
+    writeLS(OFF_K.prep, offPrep);
+    renderOfficeInner();
+  }
+
+  $('#officeSheetBody').addEventListener('click', e => {
+    const act = e.target.closest('[data-off]');
+    if (act) {
+      const a = act.getAttribute('data-off');
+      if (a === 'todo-add') { offAddTodo(); return; }
+      if (a === 'todo-del') {
+        const id = act.getAttribute('data-id');
+        offTodo = offTodo.filter(t => t.id !== id);
+        offSaveTodo();
+        renderOfficeInner();
+        renderOfficeLabels();
+        markSaved();
+        return;
+      }
+      if (a === 'wx-refresh') { loadWeather(true); return; }
+      if (a === 'trip-save') {
+        const ti = $('#offTripTitle'), da = $('#offTripDate');
+        const title = String((ti && ti.value) || '').trim().slice(0, 30);
+        const date = String((da && da.value) || '');
+        if (!title) { toast('여행 이름을 적어 주세요'); return; }
+        if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) { toast('출발일을 골라 주세요'); return; }
+        offTrip = { title: title, date: date };
+        writeLS(OFF_K.trip, offTrip);
+        renderOfficeInner();
+        renderOfficeLabels();
+        toast('D-day를 저장했어요');
+        return;
+      }
+      if (a === 'shuffle') { offSayIdx++; offIdeaIdx++; renderOfficeInner(); return; }
+      if (a === 'goto') {
+        const tab = act.getAttribute('data-tab');
+        closeSheet();
+        if (tab) showTab(tab);
+        return;
+      }
+      return;
+    }
+    const row = e.target.closest('[data-todo]');
+    if (row) { offToggleTodo(row.getAttribute('data-todo')); return; }
+    const prep = e.target.closest('[data-prep]');
+    if (prep) offTogglePrep(prep.getAttribute('data-prep'));
+  });
+  $('#officeSheetBody').addEventListener('keydown', e => {
+    if (e.key === 'Enter' && e.target && e.target.id === 'offTodoInput') { e.preventDefault(); offAddTodo(); }
+  });
+
+  $$('.pin').forEach(b => {
+    b.addEventListener('click', () => openOffice(b.getAttribute('data-pin')));
+  });
+
   /* ---------- tabs ---------- */
-  const TABS = ['growth', 'posting', 'collab', 'reuse'];
+  const TABS = ['office', 'growth', 'posting', 'collab', 'reuse'];
   const TAB_ALIAS = { tracker: 'growth', generator: 'posting', more: 'posting', recycle: 'reuse' };
   function showTab(name){
-    const target = TABS.indexOf(name) >= 0 ? name : 'growth';
+    const target = TABS.indexOf(name) >= 0 ? name : 'office';
     $$('.panel').forEach(p => { p.hidden = p.id !== 'panel-' + target; });
     $$('.tab-btn').forEach(b => b.classList.toggle('is-active', b.getAttribute('data-tab') === target));
     writeLS(KEY.tab, target, true);
@@ -5305,9 +5799,9 @@
   stLoadFonts();
   $('#rcDate').value = TODAY;
 
-  const savedTabRaw = readLS(KEY.tab, 'growth');
+  const savedTabRaw = readLS(KEY.tab, 'office');
   const savedTab = TAB_ALIAS[savedTabRaw] || savedTabRaw;
-  showTab(TABS.indexOf(savedTab) >= 0 ? savedTab : 'growth');
+  showTab(TABS.indexOf(savedTab) >= 0 ? savedTab : 'office');
   showPosting(readLS(KEY.postSeg, 'tag'));
   showCollab(readLS(KEY.collabSeg, 'sponsor'));
 
@@ -5316,6 +5810,7 @@
 
   renderSyncLine();
   loadAuto();
+  renderOfficeLabels();
 
   /* service worker (https only) */
   if ('serviceWorker' in navigator && location.protocol === 'https:') {

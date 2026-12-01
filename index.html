@@ -161,6 +161,7 @@
   .hd-ic.peach{background:var(--peach-soft);color:#DB8877}
   .hd-ic .ic{width:16px;height:16px}
   .card-head .sub{font-size:10.5px;color:var(--muted);font-weight:700;white-space:nowrap}
+  .head-acts{display:flex;align-items:center;gap:6px;flex:0 0 auto}
   .muted{color:var(--muted)}
   .hint{font-size:11.5px;color:var(--muted);line-height:1.6}
 
@@ -1406,8 +1407,13 @@
       <div class="card">
         <div class="card-head">
           <h2><span class="hd-ic"><svg class="ic"><use href="#i-note"></use></svg></span>협찬 목록</h2>
-          <button class="copy-mini" id="spCsv"><svg class="ic ic-xs"><use href="#i-down"></use></svg>CSV</button>
+          <div class="head-acts">
+            <button class="copy-mini" id="spImport"><svg class="ic ic-xs"><use href="#i-up"></use></svg>파일 불러오기</button>
+            <button class="copy-mini" id="spCsv"><svg class="ic ic-xs"><use href="#i-down"></use></svg>CSV</button>
+          </div>
         </div>
+        <input type="file" id="spImportFile" accept=".csv,.json,text/csv,application/json" hidden>
+        <p class="hint" id="spImportNote" style="margin:-4px 0 10px" hidden></p>
         <div class="chips" id="spFilter" style="margin-bottom:12px"></div>
         <div id="spList"></div>
       </div>
@@ -1722,12 +1728,12 @@
   }
 
   let toastTimer = null;
-  function toast(msg){
+  function toast(msg, ms){
     const t = $('#toast');
     t.textContent = msg;
     t.classList.add('show');
     clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => t.classList.remove('show'), 1800);
+    toastTimer = setTimeout(() => t.classList.remove('show'), ms || 1800);
   }
 
   const saveDot = $('#saveDot');
@@ -3074,6 +3080,187 @@
     return list.slice().sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')) ||
       String(b.id).localeCompare(String(a.id)));
   }
+
+  /* ---------- 협찬 기록 파일 불러오기 (CSV · JSON) ---------- */
+  /* '25.07.27' · '2025-07-27' · '2025.7.27' 을 모두 2025-07-27 로 맞춥니다 */
+  function spDate(v){
+    const s = String(v == null ? '' : v).trim();
+    if (!s) return '';
+    let m = s.match(/^(\d{4})[.\-\/](\d{1,2})[.\-\/](\d{1,2})/);
+    if (m) return m[1] + '-' + pad2(+m[2]) + '-' + pad2(+m[3]);
+    m = s.match(/^(\d{2})[.\-\/](\d{1,2})[.\-\/](\d{1,2})/);
+    if (m) return '20' + m[1] + '-' + pad2(+m[2]) + '-' + pad2(+m[3]);
+    return '';
+  }
+  /* '무료' → 0, '39,000' → 39000, '5만원' → 50000 */
+  function spAmount(v){
+    const s = String(v == null ? '' : v).replace(/\s/g, '');
+    if (!s || /무료|없음|^-$/.test(s)) return 0;
+    let n = Number(s.replace(/[^\d.]/g, ''));
+    if (!isFinite(n)) return 0;
+    if (n > 0 && n < 1000 && /만/.test(s)) n = n * 10000;
+    return Math.max(0, Math.round(n));
+  }
+  /* 가게명·비고로 카테고리를 짐작합니다 (앱 카테고리는 맛집 · 숙소 · 배송형 뿐) */
+  function spCat(name, extra){
+    const t = String(name || '') + ' ' + String(extra || '');
+    if (/스테이|호텔|펜션|숙소|리조트|풀빌라|숙박|1박/.test(t)) return '숙소';
+    if (/배송|택배|제품/.test(t)) return '배송형';
+    return '맛집';
+  }
+  /* 메모는 '[지역] 업체 · 비고' 로 조합하고 빈 칸은 빼요 */
+  function spNote(region, vendor, memo){
+    const head = String(region || '').trim();
+    const parts = [];
+    if (String(vendor || '').trim()) parts.push(String(vendor).trim());
+    if (String(memo || '').trim()) parts.push(String(memo).trim());
+    const body = parts.join(' · ');
+    if (head && body) return '[' + head + '] ' + body;
+    if (head) return '[' + head + ']';
+    return body;
+  }
+  /* 따옴표·줄바꿈이 든 칸도 깨지지 않는 CSV 읽기 */
+  function parseCsv(text){
+    const rows = [], n = text.length;
+    let row = [], cell = '', q = false;
+    for (let i = 0; i < n; i++){
+      const c = text.charAt(i);
+      if (q){
+        if (c === '"'){ if (text.charAt(i + 1) === '"'){ cell += '"'; i++; } else q = false; }
+        else cell += c;
+      } else if (c === '"'){ q = true; }
+      else if (c === ','){ row.push(cell); cell = ''; }
+      else if (c === '\n'){ row.push(cell); rows.push(row); row = []; cell = ''; }
+      else if (c !== '\r'){ cell += c; }
+    }
+    if (cell !== '' || row.length){ row.push(cell); rows.push(row); }
+    return rows.filter(r => r.some(v => String(v).trim() !== ''));
+  }
+  const SP_HEAD = {
+    date: ['날짜', '일자', '다녀온날', 'date'],
+    name: ['가게명', '항목명', '매장명', '상호명', '가게', 'name', 'title'],
+    amount: ['지원금', '협찬금액', '금액', 'amount', 'price'],
+    category: ['카테고리', '구분', 'category'],
+    status: ['상태', 'status'],
+    note: ['비고', '메모', 'note', 'memo'],
+    region: ['지역', 'region'],
+    vendor: ['업체', '업체명', 'vendor', '제공처']
+  };
+  function spHeadMap(cells){
+    const out = {};
+    Object.keys(SP_HEAD).forEach(k => { out[k] = -1; });
+    cells.forEach((c, i) => {
+      let v = String(c || '').replace(/[\s()\[\]{}]/g, '').toLowerCase();
+      if (/원$/.test(v)) v = v.slice(0, -1);
+      Object.keys(SP_HEAD).forEach(k => {
+        if (out[k] < 0 && SP_HEAD[k].indexOf(v) >= 0) out[k] = i;
+      });
+    });
+    return out;
+  }
+  function spRecord(o){
+    const name = String(o && o.name || '').trim();
+    if (!name || /^(총계|합계|소계|총 |소계 )/.test(name)) return null;
+    const cat = SP_CATS.some(c => c.id === o.category) ? o.category : spCat(name, (o.memo || o.note || ''));
+    return {
+      name: name,
+      date: spDate(o.date),
+      category: cat,
+      amount: spAmount(o.amount),
+      status: SP_STATUS.indexOf(o.status) >= 0 ? o.status : '리뷰완료',
+      note: String(o.note || '').trim()
+    };
+  }
+  function spRecordsFromCsv(text){
+    const rows = parseCsv(String(text).replace(/^\ufeff/, ''));
+    if (!rows.length) return [];
+    const H = spHeadMap(rows[0]);
+    const hasHeader = H.name >= 0 || H.date >= 0;
+    const body = hasHeader ? rows.slice(1) : rows;
+    const out = [];
+    body.forEach(cells => {
+      const cell = i => (i >= 0 && i < cells.length ? String(cells[i] || '').trim() : '');
+      /* 연번 · 날짜 · 카테고리 · 항목명 칸에 총계/합계/소계 가 있으면 그 줄은 건너뜀 */
+      if (/(총계|합계|소계|총합)/.test(cells.slice(0, 4).join(' '))) return;
+      if (/^총 /.test(cell(H.name))) return;
+      let o;
+      if (hasHeader){
+        o = H.category >= 0
+          ? { name: cell(H.name), date: cell(H.date), amount: cell(H.amount), category: cell(H.category), status: cell(H.status), note: cell(H.note), memo: cell(H.note) }
+          : { name: cell(H.name), date: cell(H.date), amount: cell(H.amount), note: spNote(cell(H.region), cell(H.vendor), cell(H.note)), memo: cell(H.note) };
+      } else {
+        /* 머리글 없는 파일은 연번 / 날짜 / 지역 / 가게명 / 지원금 / 업체 / 비고 순서로 읽어요 */
+        o = { name: cell(3), date: cell(1), amount: cell(4), note: spNote(cell(2), cell(5), cell(6)), memo: cell(6) };
+      }
+      const rec = spRecord(o);
+      if (rec) out.push(rec);
+    });
+    return out;
+  }
+  function spRecordsFromJson(text){
+    const data = JSON.parse(text);
+    const arr = Array.isArray(data) ? data
+      : (data && Array.isArray(data.sponsors)) ? data.sponsors
+      : (data && Array.isArray(data.memos)) ? data.memos : null;
+    if (!arr) throw new Error('no sponsors');
+    return arr.map(o => spRecord({
+      name: o && (o.name || o.title),
+      date: o && (o.date || o.due),
+      amount: o && (o.amount || o.price),
+      category: o && o.category,
+      status: o && o.status,
+      note: o && (o.note || o.memo),
+      memo: o && (o.note || o.memo)
+    })).filter(Boolean);
+  }
+  /* 날짜 + 이름이 같은 기록은 건너뛰고 새 기록만 덧붙입니다 */
+  function spImportRecords(list){
+    const keyOf = r => String(r.date || '') + '|' + String(r.name || '').replace(/\s+/g, '').toLowerCase();
+    const seen = {};
+    sponsors.forEach(r => { seen[keyOf(r)] = true; });
+    let added = 0, dup = 0;
+    list.forEach(r => {
+      const k = keyOf(r);
+      if (seen[k]) { dup++; return; }
+      seen[k] = true;
+      sponsors.push({ id: uid(), name: r.name, date: r.date, category: r.category, amount: r.amount, status: r.status, note: r.note, legacy: false });
+      added++;
+    });
+    if (added) writeLS(KEY.sponsor, sponsors);
+    renderSponsors();
+    const line = $('#spImportNote');
+    if (line){
+      line.hidden = false;
+      line.textContent = added
+        ? '파일에서 ' + added + '건을 불러왔어요' + (dup ? ' · 이미 있던 ' + dup + '건은 건너뜀' : '') +
+          ' · 총 ' + sponsors.length + '건 ' + fmt(spTotals(sponsors).sum) + '원'
+        : '새로 담을 기록이 없어요 · 이미 있는 기록 ' + dup + '건';
+    }
+    if (added) toast('새로 ' + added + '건 불러왔어요' + (dup ? ' · 중복 ' + dup + '건 건너뜀' : ''), 3600);
+    else toast(dup ? '이미 있는 기록이에요 · 중복 ' + dup + '건' : '불러올 기록을 찾지 못했어요', 3200);
+    return added;
+  }
+  $('#spImport').addEventListener('click', () => $('#spImportFile').click());
+  $('#spImportFile').addEventListener('change', e => {
+    const file = e.target.files && e.target.files[0];
+    e.target.value = '';
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      let list = [];
+      try {
+        const text = String(reader.result || '');
+        list = /^\s*[\[{]/.test(text) ? spRecordsFromJson(text) : spRecordsFromCsv(text);
+      } catch (err) {
+        toast('파일을 읽지 못했어요 · CSV나 JSON인지 확인해 주세요', 3600);
+        return;
+      }
+      if (!list.length) { toast('파일에서 협찬 기록을 찾지 못했어요', 3200); return; }
+      spImportRecords(list);
+    };
+    reader.onerror = () => toast('파일을 읽지 못했어요', 3200);
+    reader.readAsText(file, 'utf-8');
+  });
 
   function renderSponsors(){
     const t = spTotals(sponsors);

@@ -1,6 +1,6 @@
 /* 도토리하루 매니저 · 오프라인 캐시 (https 에서만 동작) */
-const CACHE = 'dotori-v7';
-const ASSETS = ['./', './index.html', './manifest.json', './icon-180.png?v=2', './icon-192.png?v=2', './icon-512.png?v=2'];
+const CACHE = 'dotori-v8';
+const ASSETS = ['./', './index.html', './manifest.json', './icon-180.png?v=2', './icon-192.png?v=2', './icon-512.png?v=2', './squirrel-char.png', './squirrel-room.png'];
 
 self.addEventListener('install', event => {
   event.waitUntil(
@@ -27,6 +27,18 @@ self.addEventListener('fetch', event => {
         caches.open(CACHE).then(cache => cache.put(req, copy)).catch(() => {});
         return res;
       }).catch(() => caches.match(req))
+    );
+    return;
+  }
+
+  /* 화면(index.html)은 네트워크 우선 — 새 버전이 폰에 바로 뜨도록 */
+  if (url.pathname.endsWith('/') || url.pathname.endsWith('/index.html')) {
+    event.respondWith(
+      fetch(req).then(res => {
+        const copy = res.clone();
+        caches.open(CACHE).then(cache => cache.put(req, copy)).catch(() => {});
+        return res;
+      }).catch(() => caches.match(req).then(hit => hit || caches.match('./index.html')))
     );
     return;
   }

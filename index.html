@@ -1781,7 +1781,8 @@
     lock: 'dotori.lock.v1',
     kit: 'dotori.mediakit.v1',
     pitch: 'dotori.pitch.v1',
-    kw: 'dotori.keywords.v1'
+    kw: 'dotori.keywords.v1',
+    officeSeen: 'dotori.officeSeen.v1'
   };
   function readLS(key, fallback){
     try {
@@ -5763,11 +5764,11 @@
   /* ---------- tabs ---------- */
   const TABS = ['office', 'growth', 'posting', 'collab', 'reuse'];
   const TAB_ALIAS = { tracker: 'growth', generator: 'posting', more: 'posting', recycle: 'reuse' };
-  function showTab(name){
+  function showTab(name, silent){
     const target = TABS.indexOf(name) >= 0 ? name : 'office';
     $$('.panel').forEach(p => { p.hidden = p.id !== 'panel-' + target; });
     $$('.tab-btn').forEach(b => b.classList.toggle('is-active', b.getAttribute('data-tab') === target));
-    writeLS(KEY.tab, target, true);
+    if (!silent) writeLS(KEY.tab, target, true);
     window.scrollTo(0, 0);
   }
   $$('.tab-btn').forEach(b => {
@@ -5801,7 +5802,11 @@
 
   const savedTabRaw = readLS(KEY.tab, 'office');
   const savedTab = TAB_ALIAS[savedTabRaw] || savedTabRaw;
-  showTab(TABS.indexOf(savedTab) >= 0 ? savedTab : 'office');
+  let bootTab = TABS.indexOf(savedTab) >= 0 ? savedTab : 'office';
+  /* 비서실이 처음 생긴 버전에서는 한 번만 비서실로 열어 드립니다 (그 뒤로는 마지막에 보던 탭 그대로) */
+  const firstOfficeVisit = !readLS(KEY.officeSeen, false);
+  if (firstOfficeVisit) writeLS(KEY.officeSeen, true, true);
+  showTab(firstOfficeVisit ? 'office' : bootTab, firstOfficeVisit);
   showPosting(readLS(KEY.postSeg, 'tag'));
   showCollab(readLS(KEY.collabSeg, 'sponsor'));
 

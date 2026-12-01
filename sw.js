@@ -1,5 +1,5 @@
 /* 도토리하루 매니저 · 오프라인 캐시 (https 에서만 동작) */
-const CACHE = 'dotori-v9';
+const CACHE = 'dotori-v10';
 const ASSETS = ['./', './index.html', './manifest.json', './icon-180.png?v=3', './icon-192.png?v=3', './icon-512.png?v=3', './squirrel-face.png?v=3', './squirrel-char.png', './squirrel-room.png'];
 
 self.addEventListener('install', event => {

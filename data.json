@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "source": "binifilm",
-  "updatedAt": "2026-12-03T00:02:07+09:00",
+  "updatedAt": "2026-12-04T00:02:57+09:00",
   "blogOpenDate": "2025-04-14",
-  "totalPosts": 738,
+  "totalPosts": 739,
   "records": [
     {
       "date": "2026-11-16",
@@ -28,6 +28,13 @@
     }
   ],
   "posts": [
+    {
+      "date": "2026-12-03",
+      "count": 1,
+      "titles": [
+        "당진 감성 카페ㅣ트리와 노을뷰 상오리사무소"
+      ]
+    },
     {
       "date": "2026-12-02",
       "count": 3,
@@ -3258,6 +3265,11 @@
     }
   ],
   "postsList": [
+    {
+      "date": "2026-12-03",
+      "title": "당진 감성 카페ㅣ트리와 노을뷰 상오리사무소",
+      "link": "https://blog.naver.com/binifilm/224502315673"
+    },
     {
       "date": "2026-12-02",
       "title": "아산 독채 펜션ㅣ한옥 감성 숙소 서담스테이 제대로 즐기는 방법",

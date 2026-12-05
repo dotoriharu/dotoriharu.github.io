@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "source": "binifilm",
-  "updatedAt": "2026-12-05T00:05:33+09:00",
+  "updatedAt": "2026-12-06T00:03:36+09:00",
   "blogOpenDate": "2025-04-14",
-  "totalPosts": 741,
+  "totalPosts": 742,
   "records": [
     {
       "date": "2026-11-16",
@@ -28,6 +28,13 @@
     }
   ],
   "posts": [
+    {
+      "date": "2026-12-05",
+      "count": 1,
+      "titles": [
+        "서울 가볼만한 곳ㅣ비 오는 날 덕수궁 풍경 단풍 돌담길"
+      ]
+    },
     {
       "date": "2026-12-04",
       "count": 2,
@@ -3273,6 +3280,11 @@
     }
   ],
   "postsList": [
+    {
+      "date": "2026-12-05",
+      "title": "서울 가볼만한 곳ㅣ비 오는 날 덕수궁 풍경 단풍 돌담길",
+      "link": "https://blog.naver.com/binifilm/224505167783"
+    },
     {
       "date": "2026-12-04",
       "title": "나트랑 리조트ㅣ아미아나 리조트 나짱 5성급 수영장 프라이빗 비치",

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "source": "binifilm",
-  "updatedAt": "2026-12-10T02:01:49+09:00",
+  "updatedAt": "2026-12-11T02:01:26+09:00",
   "blogOpenDate": "2025-04-14",
-  "totalPosts": 744,
+  "totalPosts": 745,
   "records": [
     {
       "date": "2026-11-16",
@@ -35,6 +35,13 @@
     }
   ],
   "posts": [
+    {
+      "date": "2026-12-10",
+      "count": 1,
+      "titles": [
+        "아산 맛집ㅣ돼지갈비 매운갈비찜 가족 모임 촌장골"
+      ]
+    },
     {
       "date": "2026-12-09",
       "count": 1,
@@ -3301,6 +3308,11 @@
     }
   ],
   "postsList": [
+    {
+      "date": "2026-12-10",
+      "title": "아산 맛집ㅣ돼지갈비 매운갈비찜 가족 모임 촌장골",
+      "link": "https://blog.naver.com/binifilm/224511689121"
+    },
     {
       "date": "2026-12-09",
       "title": "야식 메뉴 추천ㅣ경성떡볶이 닭발떡볶이 내돈내산",

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "source": "binifilm",
-  "updatedAt": "2026-12-11T02:01:26+09:00",
+  "updatedAt": "2026-12-12T13:04:36+09:00",
   "blogOpenDate": "2025-04-14",
-  "totalPosts": 745,
+  "totalPosts": 748,
   "records": [
     {
       "date": "2026-11-16",
@@ -35,6 +35,14 @@
     }
   ],
   "posts": [
+    {
+      "date": "2026-12-11",
+      "count": 2,
+      "titles": [
+        "나트랑 맛집ㅣ뚝배기 쌀국수 포한푹 재방문 내돈내산 할인 꿀팁",
+        "다이소 추천템ㅣ북밴드 아이패드 꾸미기 밴딩 펜케이스 필통 추천"
+      ]
+    },
     {
       "date": "2026-12-10",
       "count": 1,
@@ -2754,8 +2762,9 @@
     },
     {
       "date": "2025-11-02",
-      "count": 1,
+      "count": 2,
       "titles": [
+        "[이달의 소비]다이소 북커버/아이패드 미니 파우치 추천(토마토 북커버와 비교)",
         "[천안]카페 모게닉"
       ]
     },
@@ -3309,6 +3318,16 @@
   ],
   "postsList": [
     {
+      "date": "2026-12-11",
+      "title": "다이소 추천템ㅣ북밴드 아이패드 꾸미기 밴딩 펜케이스 필통 추천",
+      "link": "https://blog.naver.com/binifilm/224512636603"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "나트랑 맛집ㅣ뚝배기 쌀국수 포한푹 재방문 내돈내산 할인 꿀팁",
+      "link": "https://blog.naver.com/binifilm/224512459254"
+    },
+    {
       "date": "2026-12-10",
       "title": "아산 맛집ㅣ돼지갈비 매운갈비찜 가족 모임 촌장골",
       "link": "https://blog.naver.com/binifilm/224511689121"
@@ -3381,7 +3400,12 @@
     {
       "date": "2026-11-28",
       "title": "아산 카페ㅣ온양온천역 감성 카페 오아시스 포 어스",
-      "link": "https://blog.naver.com/binifilm/224495969392"
+      "link": "https://blog.naver.com/binifilm/224495969392",
+      "done": {
+        "card": true,
+        "thread": true,
+        "reels": true
+      }
     },
     {
       "date": "2026-11-28",
@@ -6607,6 +6631,11 @@
       "date": "2025-11-02",
       "title": "[천안]카페 모게닉",
       "link": "https://blog.naver.com/binifilm/224062092991"
+    },
+    {
+      "date": "2025-11-02",
+      "title": "[이달의 소비]다이소 북커버/아이패드 미니 파우치 추천(토마토 북커버와 비교)",
+      "link": "https://blog.naver.com/binifilm/224061569155"
     },
     {
       "date": "2025-11-01",

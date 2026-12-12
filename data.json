@@ -3320,12 +3320,22 @@
     {
       "date": "2026-12-11",
       "title": "다이소 추천템ㅣ북밴드 아이패드 꾸미기 밴딩 펜케이스 필통 추천",
-      "link": "https://blog.naver.com/binifilm/224512636603"
+      "link": "https://blog.naver.com/binifilm/224512636603",
+      "done": {
+        "card": true,
+        "thread": false,
+        "reels": false
+      }
     },
     {
       "date": "2026-12-11",
       "title": "나트랑 맛집ㅣ뚝배기 쌀국수 포한푹 재방문 내돈내산 할인 꿀팁",
-      "link": "https://blog.naver.com/binifilm/224512459254"
+      "link": "https://blog.naver.com/binifilm/224512459254",
+      "done": {
+        "card": true,
+        "thread": false,
+        "reels": true
+      }
     },
     {
       "date": "2026-12-10",

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "source": "binifilm",
-  "updatedAt": "2026-12-13T00:01:28+09:00",
+  "updatedAt": "2026-12-14T00:05:31+09:00",
   "blogOpenDate": "2025-04-14",
-  "totalPosts": 750,
+  "totalPosts": 751,
   "records": [
     {
       "date": "2026-11-16",
@@ -35,6 +35,13 @@
     }
   ],
   "posts": [
+    {
+      "date": "2026-12-13",
+      "count": 1,
+      "titles": [
+        "나트랑 쇼핑 추천ㅣ나트랑 시내 옷가게 1-2만원대 휴양지룩 쇼핑"
+      ]
+    },
     {
       "date": "2026-12-12",
       "count": 2,
@@ -3325,6 +3332,11 @@
     }
   ],
   "postsList": [
+    {
+      "date": "2026-12-13",
+      "title": "나트랑 쇼핑 추천ㅣ나트랑 시내 옷가게 1-2만원대 휴양지룩 쇼핑",
+      "link": "https://blog.naver.com/binifilm/224514930062"
+    },
     {
       "date": "2026-12-12",
       "title": "아산 백숙 맛집ㅣ토종닭 묵은지 닭도리탕 대가능이버섯백숙",

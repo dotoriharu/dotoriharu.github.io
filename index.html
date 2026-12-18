@@ -462,10 +462,10 @@
   .tab-btn .ic{width:19px;height:19px}
   .tab-btn.is-active{color:#3F7C64;background:var(--mint-soft)}
   .tab-btn:active{transform:scale(.97)}
-  /* 5탭(비서실·성장·포스팅·체험단·재활용) — 375px 폭에서도 줄바꿈 없이 */
-  .tabbar-inner{gap:1px}
-  .tab-btn{font-size:9.8px;gap:2px;letter-spacing:-.45px;padding:0 1px;white-space:nowrap;min-width:0}
-  .tab-btn .ic{width:17.5px;height:17.5px}
+  /* 4탭(비서실·성장·포스팅·체험단) — 375px 폭에서도 줄바꿈 없이 */
+  .tabbar-inner{gap:2px}
+  .tab-btn{font-size:11px;gap:3px;letter-spacing:-.35px;padding:0 2px;white-space:nowrap;min-width:0}
+  .tab-btn .ic{width:18px;height:18px}
   .tab-btn .tab-ava{width:22px;height:22px;border-radius:50%;object-fit:cover;display:block;box-shadow:0 1px 3px rgba(92,75,59,.18)}
 
   /* ===== misc ===== */
@@ -570,54 +570,6 @@
   .hall-item.mint .h-emo{background:#E7F7EF}
   .hall-empty{font-size:11.5px;font-weight:700;color:#B3A491;text-align:center;line-height:1.7;padding:12px 0}
   .hall-foot{margin:10px 0 0;font-size:10px;font-weight:700;color:#B3A491;text-align:center;line-height:1.6;letter-spacing:-.2px}
-
-  /* ===== recycle : 찾기 / 더 보기 ===== */
-  .rc-search{position:relative;margin:0 0 9px}
-  .rc-search .ic{position:absolute;left:11px;top:50%;transform:translateY(-50%);width:15px;height:15px;color:#C3B7A6}
-  .rc-search input{
-    width:100%;min-height:42px;border-radius:14px;border:2px solid var(--line);background:#FFFEF9;
-    padding:0 12px 0 34px;font-family:var(--font-body);font-size:12.5px;font-weight:700;color:var(--ink);
-  }
-  .rc-search input::placeholder{color:#C3B7A6;font-weight:700}
-  .rc-search input:focus{border-color:#BFE9D5;outline:none}
-
-  /* ===== recycle board ===== */
-  .rc-hero{
-    position:relative;overflow:hidden;border-radius:24px;padding:14px 15px;margin-bottom:12px;
-    background:#F5FBF7;
-    border:2px solid #E7F3EC;box-shadow:none;
-  }
-  .rc-hero .lbl{font-size:10.5px;font-weight:800;color:#7E9B88;display:flex;align-items:center;gap:5px;letter-spacing:-.1px}
-  .rc-hero .lbl .ic{width:14px;height:14px}
-  .rc-sum{font-family:var(--font-cute);font-size:16px;font-weight:800;color:#3F7C64;letter-spacing:-.5px;margin:5px 0 10px;line-height:1.42;word-break:keep-all}
-  .rc-sum b{font-weight:800;color:#2F6B54}
-  .rc-sum em{font-style:normal;color:#C4745E}
-  .rc-bar{height:10px;border-radius:99px;background:#FFFFFFB8;border:1.5px solid #FFFDF7;overflow:hidden}
-  .rc-bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--mint),#B7EBCF);transition:width .3s}
-  .rc-types{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
-  .rc-type{font-size:10.5px;font-weight:800;background:#FFFFFFC0;color:#7B8C81;padding:5px 9px;border-radius:11px 11px 11px 3px;display:inline-flex;align-items:center;gap:4px;letter-spacing:-.2px}
-  .rc-type b{color:#3F7C64;font-variant-numeric:tabular-nums}
-
-  .rc-row{border:2px solid #F7F1E4;border-radius:20px;padding:11px 12px;margin-bottom:9px;background:#FFFDF7}
-  .rc-row.all{border-color:#DFF3E8;background:#FDFEFC}
-  .rc-top{display:flex;align-items:flex-start;gap:6px;margin-bottom:5px}
-  .rc-when{font-size:10px;font-weight:800;color:#B3A491;font-variant-numeric:tabular-nums;flex:0 0 auto;padding-top:3px;letter-spacing:-.2px}
-  .rc-name{flex:1;min-width:0;font-size:12.8px;font-weight:800;color:var(--ink);letter-spacing:-.3px;line-height:1.45;word-break:keep-all}
-  .rc-link{display:flex;align-items:center;gap:3px;font-size:10.5px;font-weight:800;color:#4E9078;margin:0 0 8px;max-width:100%;text-decoration:none;line-height:1.4}
-  .rc-link .ic{width:12px;height:12px;flex:0 0 12px}
-  .rc-link span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-  .rc-memo{display:block;font-size:10.5px;font-weight:700;color:#9A8A79;margin:-1px 0 8px;line-height:1.5;word-break:break-word}
-  .rc-tg{display:flex;gap:5px}
-  .tgl{
-    flex:1;min-width:0;min-height:38px;border-radius:13px;border:2px solid var(--line);background:#FFFEF9;
-    color:#B3A491;font-size:11.5px;font-weight:800;display:flex;align-items:center;justify-content:center;gap:3px;
-    transition:.14s;font-family:var(--font-cute);letter-spacing:-.3px;
-  }
-  .tgl .ic{width:12px;height:12px;opacity:.45}
-  .tgl.is-on{background:var(--mint-soft);border-color:#BFE9D5;color:#2F5B49}
-  .tgl.is-on .ic{opacity:1}
-  .tgl:active{transform:translateY(1px)}
-  .tgl span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 
   /* ===== sponsorship tracker ===== */
   .sp-hero{
@@ -1550,60 +1502,6 @@
       </div>
     </section>
 
-    <!-- ================= TAB 4 : 재활용 ================= -->
-    <section id="panel-reuse" class="panel" hidden>
-      <div class="tab-head">
-        <span class="th-ic"><svg class="ic"><use href="#i-remake"></use></svg></span>
-        <div class="th-txt">
-          <h2 class="th-title">재활용</h2>
-          <p class="th-sub">다시 쓸 글 고르기 · 만들기는 포스팅 탭</p>
-        </div>
-      </div>
-      <div id="reuse-board">
-      <div class="rc-hero">
-        <p class="rc-sum" id="rcSum">아직 등록된 글이 없어요</p>
-        <div class="rc-bar"><i id="rcBar" style="width:0%"></i></div>
-        <div class="rc-types" id="rcTypes"></div>
-      </div>
-
-      <div class="card">
-        <div class="card-head">
-          <h2><span class="hd-ic"><svg class="ic"><use href="#i-remake"></use></svg></span>재활용 목록</h2>
-          <span class="sub" id="rcCount"></span>
-        </div>
-        <div class="rc-search">
-          <svg class="ic"><use href="#i-search"></use></svg>
-          <input type="text" id="rcSearch" placeholder="제목으로 찾기 (예: 순천, 다이소)" autocomplete="off">
-        </div>
-        <div id="rcList"></div>
-        <button class="btn btn-ghost btn-sm btn-block" id="rcMore" style="margin-top:8px" hidden>더 보기</button>
-        <button class="btn btn-ghost btn-sm btn-block" id="rcRestore" style="margin-top:8px" hidden>숨긴 자동 글 되돌리기</button>
-      </div>
-
-      <div class="card">
-        <div class="card-head">
-          <h2><span class="hd-ic peach"><svg class="ic"><use href="#i-plus"></use></svg></span>발행한 글 등록</h2>
-          <span class="sub" id="rcAutoNote"></span>
-        </div>
-        <div class="field">
-          <label for="rcTitle">글 제목</label>
-          <input type="text" id="rcTitle" placeholder="예: 순천 1박 2일 뚜벅이 총정리" autocomplete="off">
-        </div>
-        <div class="two-col">
-          <div class="field" style="margin-bottom:11px">
-            <label for="rcDate">발행일</label>
-            <input type="date" id="rcDate">
-          </div>
-          <div class="field" style="margin-bottom:11px">
-            <label for="rcLink">링크 · 메모</label>
-            <input type="text" id="rcLink" placeholder="blog.naver.com/..." autocomplete="off">
-          </div>
-        </div>
-        <button class="btn btn-mint btn-block" id="rcAdd"><svg class="ic"><use href="#i-plus"></use></svg>보드에 추가</button>
-        <p class="hint" style="margin-top:10px">제목만 있어도 추가돼요 · 카드뉴스·스레드·릴스는 누를 때마다 바로 저장됩니다</p>
-      </div>
-      </div>
-    </section>
   </main>
 
   <p class="foot-sprout"><svg class="ic"><use href="#i-sprout"></use></svg></p>
@@ -1616,7 +1514,6 @@
     <button class="tab-btn" data-tab="growth"><svg class="ic"><use href="#i-trend"></use></svg>성장</button>
     <button class="tab-btn" data-tab="posting"><svg class="ic"><use href="#i-pencil"></use></svg>포스팅</button>
     <button class="tab-btn" data-tab="collab"><svg class="ic"><use href="#i-leaf"></use></svg>체험단</button>
-    <button class="tab-btn" data-tab="reuse"><svg class="ic"><use href="#i-remake"></use></svg>재활용</button>
   </div>
 </nav>
 
@@ -1782,9 +1679,6 @@
     tab: 'dotori.tab.v1',
     postSeg: 'dotori.postSeg.v1',
     collabSeg: 'dotori.collabSeg.v1',
-    recycle: 'dotori.recycle.v1',
-    rcHidden: 'dotori.recycleHidden.v1',
-    rcSeg: 'dotori.recycleSeg.v1',
     studio: 'dotori.studio.v1',
     lock: 'dotori.lock.v1',
     kit: 'dotori.mediakit.v1',
@@ -1838,7 +1732,7 @@
   let hiddenAuto = readLS(KEY.hidden, []);
   if (!Array.isArray(hiddenAuto)) hiddenAuto = [];
 
-  const AUTO = { records: [], posts: {}, recycle: [], updatedAt: '', loaded: false, ok: false };
+  const AUTO = { records: [], posts: {}, postsList: [], updatedAt: '', loaded: false, ok: false };
   const isoOf = d => d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate());
   const TODAY = isoOf(new Date());
   const WEEKDAYS = ['일', '월', '화', '수', '목', '금', '토'];
@@ -2445,7 +2339,7 @@
       }
       AUTO.posts = pm;
 
-      /* 발행한 글 목록(postsList / recentBlogs) → 재활용 보드로 자동 병합 */
+      /* 발행한 글 목록(postsList / recentBlogs) — 미디어킷 '최근 발행 글'에서 씁니다 */
       let rawList = Array.isArray(data.postsList) ? data.postsList
                   : Array.isArray(data.recentBlogs) ? data.recentBlogs
                   : Array.isArray(data.blogPosts) ? data.blogPosts : null;
@@ -2458,22 +2352,15 @@
           }
         });
       }
-      AUTO.recycle = (rawList || []).map(x => {
+      AUTO.postsList = (rawList || []).map(x => {
         if (!x) return null;
         const title = String(x.title || x.name || '').trim();
         if (!title) return null;
         const d = String(x.date || x.published || x.publishedAt || '').slice(0, 10);
-        const date = /^\d{4}-\d{2}-\d{2}$/.test(d) ? d : '';
-        const link = String(x.link || x.url || x.memo || x.note || '').trim();
-        const raw = x.done || x.recycled || {};
-        const key = date + '|' + title.replace(/\s+/g, '').toLowerCase();
         return {
-          id: 'auto:' + key, key: key, date: date, title: title, link: link,
-          done: {
-            card: rcBool(raw.card || raw.cardnews || raw['카드뉴스']),
-            thread: rcBool(raw.thread || raw.threads || raw['스레드']),
-            reels: rcBool(raw.reels || raw.reel || raw['릴스'])
-          }
+          title: title,
+          date: /^\d{4}-\d{2}-\d{2}$/.test(d) ? d : '',
+          link: String(x.link || x.url || x.memo || x.note || '').trim()
         };
       }).filter(Boolean);
 
@@ -2487,7 +2374,6 @@
     AUTO.loaded = true;
     renderSyncLine();
     renderTracker();
-    if (typeof renderRecycle === 'function') renderRecycle();
     if (typeof renderKit === 'function') renderKit();
     if (typeof renderPitch === 'function') renderPitch();
     if (dayTarget) updateDaySheet();
@@ -2521,8 +2407,6 @@
       sponsors: sponsors,
       checks: checks,
       hiddenAuto: hiddenAuto,
-      recycle: recyclePosts,
-      recycledHidden: rcHidden,
       studio: {
         style: stStyle,
         font: stFontId,
@@ -2610,21 +2494,6 @@
           writeLS(KEY.posts, posts, true);
         }
         if (Array.isArray(data.hiddenAuto)) { hiddenAuto = data.hiddenAuto; writeLS(KEY.hidden, hiddenAuto, true); }
-        if (Array.isArray(data.recycle)) {
-          recyclePosts = data.recycle.filter(p => p && String(p.title || '').trim()).map(p => {
-            const d = String(p.date || '');
-            const dn = p.done || {};
-            return {
-              id: p.id || uid(),
-              title: String(p.title).trim(),
-              date: /^\d{4}-\d{2}-\d{2}$/.test(d) ? d : '',
-              link: String(p.link || ''),
-              done: { card: rcBool(dn.card), thread: rcBool(dn.thread), reels: rcBool(dn.reels) }
-            };
-          });
-          writeLS(KEY.recycle, recyclePosts, true);
-        }
-        if (Array.isArray(data.recycledHidden)) { rcHidden = data.recycledHidden; writeLS(KEY.rcHidden, rcHidden, true); }
         if (data.studio && typeof data.studio === 'object') {
           if (ST_STYLES.some(s => s.id === data.studio.style)) stStyle = data.studio.style;
           if (ST_FONTS.some(f => f.id === data.studio.font)) stFontId = data.studio.font;
@@ -2686,7 +2555,6 @@
           writeLS(KEY.kw, kwNotes, true);
         }
         renderTracker();
-        renderRecycle();
         renderStStyles();
         renderStFonts();
         renderStTlRows();
@@ -3519,240 +3387,6 @@
   });
   $('#capReset').addEventListener('click', () => { updateCaption(); toast('다시 만들었어요'); });
   $('#capCopy').addEventListener('click', () => copyText($('#capOut').value));
-
-  /* ================= 재활용 보드 (블로그 → 인스타 1+1) ================= */
-  const RC_TYPES = [
-    { key:'card',   label:'카드뉴스' },
-    { key:'thread', label:'스레드' },
-    { key:'reels',  label:'릴스' }
-  ];
-  const rcBool = v => (v === true || v === 'true' || v === 1 || v === '1' || v === 'y' || v === 'Y');
-  const rcUrl = s => /^https?:\/\//i.test(String(s || ''));
-  /* 긴 주소는 목록에서 짧게 — blog.naver.com/…/224477685233 처럼 도메인과 글 번호만 */
-  function rcLinkLabel(s){
-    const str = String(s || '');
-    if (!rcUrl(str)) return str;
-    try {
-      const u = new URL(str);
-      const segs = u.pathname.split('/').filter(Boolean);
-      const last = segs.length ? segs[segs.length - 1] : '';
-      return u.host.replace(/^www\./, '') + (last ? '/…/' + last : '');
-    } catch (e) { return str; }
-  }
-
-  let recyclePosts = readLS(KEY.recycle, []);
-  if (!Array.isArray(recyclePosts)) recyclePosts = [];
-  recyclePosts = recyclePosts.filter(p => p && String(p.title || '').trim()).map(p => {
-    const d = String((p && p.date) || '');
-    const dn = (p && p.done) || {};
-    return {
-      id: p.id || uid(),
-      title: String(p.title).trim(),
-      date: /^\d{4}-\d{2}-\d{2}$/.test(d) ? d : '',
-      link: String(p.link || ''),
-      done: { card: rcBool(dn.card), thread: rcBool(dn.thread), reels: rcBool(dn.reels) }
-    };
-  });
-  let rcHidden = readLS(KEY.rcHidden, []);
-  if (!Array.isArray(rcHidden)) rcHidden = [];
-
-  /* 같은 글을 두 번 세지 않도록 날짜+제목(공백 제거)으로 짝을 맞춥니다 */
-  function rcKeyOf(o){
-    return String(o.date || '') + '|' + String(o.title || '').replace(/\s+/g, '').toLowerCase();
-  }
-  function rcAll(){
-    const hidden = {};
-    rcHidden.forEach(k => { hidden[k] = 1; });
-    const seen = {};
-    recyclePosts.forEach(m => { seen[rcKeyOf(m)] = 1; });
-    const mine = recyclePosts.slice();
-    const auto = (AUTO.recycle || []).filter(a => !seen[rcKeyOf(a)] && !hidden[a.key]);
-    return mine.concat(auto).sort((a, b) => {
-      const da = String(a.date || ''), db = String(b.date || '');
-      if (da !== db) return db.localeCompare(da);
-      return String(a.title).localeCompare(String(b.title));
-    });
-  }
-  function rcIsAuto(p){ return String(p.id).indexOf('auto:') === 0; }
-
-  /* 최근 30건씩 먼저 보여주고, '더 보기'나 제목 찾기로 나머지를 꺼내 봅니다 (전체 700건대가 한 번에 그려지지 않게) */
-  const RC_PAGE = 30;
-  let rcShow = RC_PAGE;
-  let rcQuery = '';
-
-  function renderRecycle(){
-    const list = rcAll();
-    const perType = { card: 0, thread: 0, reels: 0 };
-    let full = 0;
-    list.forEach(p => {
-      let d = 0;
-      RC_TYPES.forEach(t => { if (p.done[t.key]) { perType[t.key]++; d++; } });
-      if (d === RC_TYPES.length) full++;
-    });
-    const left = list.length - full;
-
-    const sumEl = $('#rcSum');
-    if (!list.length) sumEl.innerHTML = '아직 등록된 글이 없어요';
-    else if (left === 0) sumEl.innerHTML = '재활용 완료 <b>' + full + '건</b> · 남은 글 없어요 🌰';
-    else sumEl.innerHTML = '재활용 완료 <b>' + full + '건</b> · 아직 남은 글 <em>' + left + '건</em>';
-
-    const slots = list.length * RC_TYPES.length;
-    const doneSlots = perType.card + perType.thread + perType.reels;
-    $('#rcBar').style.width = (slots ? Math.round((doneSlots / slots) * 100) : 0) + '%';
-    $('#rcTypes').innerHTML = RC_TYPES.map(t =>
-      '<span class="rc-type">' + t.label + ' <b>' + perType[t.key] + '/' + list.length + '</b></span>'
-    ).join('');
-
-    const autoN = list.filter(rcIsAuto).length;
-    const note = $('#rcAutoNote');
-    if (autoN) note.textContent = '자동 ' + autoN + '건';
-    else note.textContent = '';
-
-    const box = $('#rcList');
-    if (!list.length) {
-      box.innerHTML = '<div class="empty">아직 등록된 글이 없어요<br>아래 <b>발행한 글 등록</b>에 제목을 넣으면<br>카드뉴스·스레드·릴스 진행을 체크할 수 있어요</div>';
-      $('#rcRestore').hidden = rcHidden.length === 0;
-      $('#rcMore').hidden = true;
-      return;
-    }
-
-    const q = rcQuery.trim().toLowerCase();
-    const shown = q
-      ? list.filter(p => (p.title + ' ' + (p.link || '')).toLowerCase().indexOf(q) >= 0)
-      : list;
-    $('#rcCount').textContent = q ? shown.length + '건 찾음' : list.length + '건';
-
-    if (!shown.length) {
-      box.innerHTML = '<div class="empty">‘' + escapeHtml(rcQuery.trim()) + '’이 들어간 글을 찾지 못했어요<br>다른 단어로 찾아볼까요?</div>';
-      $('#rcMore').hidden = true;
-      $('#rcRestore').hidden = rcHidden.length === 0;
-      return;
-    }
-
-    box.innerHTML = shown.slice(0, rcShow).map(p => {
-      const isAuto = rcIsAuto(p);
-      const doneN = RC_TYPES.filter(t => p.done[t.key]).length;
-      const when = p.date ? Number(p.date.slice(5, 7)) + '.' + Number(p.date.slice(8, 10)) : '날짜 없음';
-      let linkHtml = '';
-      if (p.link) {
-        linkHtml = rcUrl(p.link)
-          ? '<a class="rc-link" href="' + escapeHtml(p.link) + '" target="_blank" rel="noopener noreferrer"><svg class="ic"><use href="#i-link"></use></svg><span>' + escapeHtml(rcLinkLabel(p.link)) + '</span></a>'
-          : '<span class="rc-memo">' + escapeHtml(p.link) + '</span>';
-      }
-      return '<div class="rc-row' + (doneN === RC_TYPES.length ? ' all' : '') + '" data-rcid="' + escapeHtml(p.id) + '">' +
-        '<div class="rc-top">' +
-          '<span class="rc-when">' + when + '</span>' +
-          '<span class="rc-name">' + escapeHtml(p.title) + '</span>' +
-          (isAuto ? '<span class="rec-badge auto">자동</span>' : '') +
-          '<button class="icon-btn danger" data-rcdel="' + escapeHtml(p.id) + '" aria-label="삭제" style="width:28px;height:28px;flex:0 0 28px"><svg class="ic" style="width:13px;height:13px"><use href="#i-trash"></use></svg></button>' +
-        '</div>' +
-        linkHtml +
-        '<div class="rc-tg">' + RC_TYPES.map(t =>
-          '<button class="tgl' + (p.done[t.key] ? ' is-on' : '') + '" data-rctgl="' + escapeHtml(p.id) + '" data-type="' + t.key + '" aria-pressed="' + (p.done[t.key] ? 'true' : 'false') + '">' +
-            '<svg class="ic"><use href="#i-check"></use></svg><span>' + t.label + '</span></button>'
-        ).join('') + '</div>' +
-      '</div>';
-    }).join('');
-    const rest = shown.length - rcShow;
-    const more = $('#rcMore');
-    more.hidden = rest <= 0;
-    if (rest > 0) more.textContent = '더 보기 · ' + rest + '건 남음';
-    $('#rcRestore').hidden = rcHidden.length === 0;
-  }
-
-  function rcToggle(id, type){
-    if (!RC_TYPES.some(t => t.key === type)) return;
-    let item = recyclePosts.find(p => p.id === id);
-    if (!item) {
-      /* 자동으로 들어온 글을 처음 건드리면 내 기록으로 옮겨 담습니다 (자동 본은 숨김) */
-      const auto = (AUTO.recycle || []).find(a => a.id === id);
-      if (!auto) return;
-      item = {
-        id: uid(), title: auto.title, date: auto.date, link: auto.link,
-        done: { card: !!auto.done.card, thread: !!auto.done.thread, reels: !!auto.done.reels }
-      };
-      recyclePosts.push(item);
-      rcHidden.push(auto.key);
-      writeLS(KEY.rcHidden, rcHidden, true);
-    }
-    item.done[type] = !item.done[type];
-    writeLS(KEY.recycle, recyclePosts);
-    renderRecycle();
-    const label = (RC_TYPES.find(t => t.key === type) || {}).label || '';
-    toast(item.done[type] ? label + ' 완료로 체크했어요' : label + ' 체크를 풀었어요');
-  }
-
-  function rcDelete(btn){
-    const id = btn.getAttribute('data-rcdel');
-    if (btn.getAttribute('data-armed') !== '1') {
-      btn.setAttribute('data-armed', '1');
-      btn.style.background = '#D9776B';
-      btn.style.color = '#fff';
-      btn.innerHTML = '?';
-      setTimeout(() => {
-        if (!btn.isConnected) return;
-        btn.removeAttribute('data-armed');
-        btn.style.background = '';
-        btn.style.color = '';
-        btn.innerHTML = '<svg class="ic" style="width:13px;height:13px"><use href="#i-trash"></use></svg>';
-      }, 2600);
-      return;
-    }
-    const mine = recyclePosts.find(p => p.id === id);
-    if (mine) {
-      recyclePosts = recyclePosts.filter(p => p.id !== id);
-      writeLS(KEY.recycle, recyclePosts);
-    } else {
-      const auto = (AUTO.recycle || []).find(a => a.id === id);
-      if (auto) { rcHidden.push(auto.key); writeLS(KEY.rcHidden, rcHidden, true); }
-    }
-    renderRecycle();
-    toast('목록에서 지웠어요');
-  }
-
-  $('#rcList').addEventListener('click', e => {
-    const tgl = e.target.closest('[data-rctgl]');
-    if (tgl) { rcToggle(tgl.getAttribute('data-rctgl'), tgl.getAttribute('data-type')); return; }
-    const del = e.target.closest('[data-rcdel]');
-    if (del) rcDelete(del);
-  });
-
-  $('#rcMore').addEventListener('click', () => {
-    rcShow += RC_PAGE;
-    renderRecycle();
-  });
-  $('#rcSearch').addEventListener('input', e => {
-    rcQuery = e.target.value || '';
-    rcShow = RC_PAGE;
-    renderRecycle();
-  });
-
-  $('#rcAdd').addEventListener('click', () => {
-    const title = ($('#rcTitle').value || '').trim();
-    if (!title) { toast('글 제목을 적어 주세요'); $('#rcTitle').focus(); return; }
-    const dateRaw = $('#rcDate').value;
-    recyclePosts.push({
-      id: uid(),
-      title: title,
-      date: /^\d{4}-\d{2}-\d{2}$/.test(dateRaw) ? dateRaw : '',
-      link: ($('#rcLink').value || '').trim(),
-      done: { card: false, thread: false, reels: false }
-    });
-    writeLS(KEY.recycle, recyclePosts);
-    $('#rcTitle').value = '';
-    $('#rcLink').value = '';
-    renderRecycle();
-    toast('보드에 추가했어요');
-  });
-  $('#rcTitle').addEventListener('keydown', e => {
-    if (e.key === 'Enter') { e.preventDefault(); $('#rcAdd').click(); }
-  });
-  $('#rcRestore').addEventListener('click', () => {
-    rcHidden = [];
-    writeLS(KEY.rcHidden, rcHidden);
-    renderRecycle();
-    toast('숨긴 자동 글을 다시 보여드릴게요');
-  });
 
   function showPosting(name){
     const target = ['tag', 'caption', 'cardnews', 'kwcheck'].indexOf(name) >= 0 ? name : 'tag';
@@ -4639,7 +4273,7 @@
   }
   function kitPlus(n){ return num(n) > 0 ? fmt(n) + '+' : '—'; }
 
-  /* 최근 발행 글 — 재활용 보드에 모인 글(자동 + 직접)에서 골라 씁니다 */
+  /* 최근 발행 글 — data.json의 공개 글 목록(postsList)에서 골라 씁니다 */
   function kitRecentPosts(){
     const seen = {}, list = [];
     const push = p => {
@@ -4650,8 +4284,7 @@
       seen[key] = 1;
       list.push({ title: t, date: String((p && p.date) || '') });
     };
-    recyclePosts.forEach(push);
-    AUTO.recycle.forEach(push);
+    (AUTO.postsList || []).forEach(push);
     list.sort((a, b) => String(b.date).localeCompare(String(a.date)));
     return list;
   }
@@ -5831,7 +5464,7 @@
       '<div class="progress"><div class="bar"><i style="width:' + Math.round(done / PREP_ITEMS.length * 100) + '%"></i></div>' +
         '<span>' + done + '/' + PREP_ITEMS.length + ' 준비</span></div>' +
       rows +
-      '<button class="btn btn-ghost btn-block" data-off="goto" data-tab="reuse" style="margin-top:10px">재활용 탭 바로가기</button>';
+      '';
   }
 
   function viewSquirrel(){
@@ -5951,8 +5584,8 @@
   });
 
   /* ---------- tabs ---------- */
-  const TABS = ['office', 'growth', 'posting', 'collab', 'reuse'];
-  const TAB_ALIAS = { tracker: 'growth', generator: 'posting', more: 'posting', recycle: 'reuse' };
+  const TABS = ['office', 'growth', 'posting', 'collab'];
+  const TAB_ALIAS = { tracker: 'growth', generator: 'posting', more: 'posting' };
   function showTab(name, silent){
     const target = TABS.indexOf(name) >= 0 ? name : 'office';
     $$('.panel').forEach(p => { p.hidden = p.id !== 'panel-' + target; });
@@ -5973,7 +5606,6 @@
   $('#spDate').value = TODAY;
   renderCapTypes();
   updateCaption();
-  renderRecycle();
   renderStStyles();
   renderStFonts();
   renderStTlRows();
@@ -5987,7 +5619,6 @@
   kitLoadFonts();
   stPhotoUI('');
   stLoadFonts();
-  $('#rcDate').value = TODAY;
 
   const savedTabRaw = readLS(KEY.tab, 'office');
   const savedTab = TAB_ALIAS[savedTabRaw] || savedTabRaw;

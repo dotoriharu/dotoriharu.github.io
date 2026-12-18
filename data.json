@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "source": "binifilm",
-  "updatedAt": "2026-12-18T10:42:04+09:00",
+  "updatedAt": "2026-12-19T04:16:26+09:00",
   "blogOpenDate": "2025-04-14",
-  "totalPosts": 756,
+  "totalPosts": 758,
   "records": [
     {
       "date": "2026-11-16",
@@ -42,6 +42,14 @@
     }
   ],
   "posts": [
+    {
+      "date": "2026-12-18",
+      "count": 2,
+      "titles": [
+        "아산 신정호 맛집ㅣ내돈내산 숯불장어구이 장어 맛집",
+        "나트랑 시내 카페ㅣCCCP커피 할인 꿀팁 반미 포장 함께 즐기기"
+      ]
+    },
     {
       "date": "2026-12-17",
       "count": 1,
@@ -3368,6 +3376,16 @@
     }
   ],
   "postsList": [
+    {
+      "date": "2026-12-18",
+      "title": "나트랑 시내 카페ㅣCCCP커피 할인 꿀팁 반미 포장 함께 즐기기",
+      "link": "https://blog.naver.com/binifilm/224521788428"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "아산 신정호 맛집ㅣ내돈내산 숯불장어구이 장어 맛집",
+      "link": "https://blog.naver.com/binifilm/224521502032"
+    },
     {
       "date": "2026-12-17",
       "title": "나트랑 맛집ㅣ목식당 예약방법 해피아워 할인 2층 에어컨실 꿀팁 내돈내산",

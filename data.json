@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "source": "binifilm",
-  "updatedAt": "2026-12-19T04:16:26+09:00",
+  "updatedAt": "2026-12-20T04:12:45+09:00",
   "blogOpenDate": "2025-04-14",
-  "totalPosts": 758,
+  "totalPosts": 759,
   "records": [
     {
       "date": "2026-11-16",
@@ -42,6 +42,13 @@
     }
   ],
   "posts": [
+    {
+      "date": "2026-12-19",
+      "count": 1,
+      "titles": [
+        "청주공항 주차 걱정 끝ㅣ반값 셔틀 주차장 내돈내산 후기"
+      ]
+    },
     {
       "date": "2026-12-18",
       "count": 2,
@@ -3376,6 +3383,11 @@
     }
   ],
   "postsList": [
+    {
+      "date": "2026-12-19",
+      "title": "청주공항 주차 걱정 끝ㅣ반값 셔틀 주차장 내돈내산 후기",
+      "link": "https://blog.naver.com/binifilm/224523242929"
+    },
     {
       "date": "2026-12-18",
       "title": "나트랑 시내 카페ㅣCCCP커피 할인 꿀팁 반미 포장 함께 즐기기",

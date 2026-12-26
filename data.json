@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "source": "binifilm",
-  "updatedAt": "2026-12-26T04:16:29+09:00",
+  "updatedAt": "2026-12-27T04:20:29+09:00",
   "blogOpenDate": "2025-04-14",
-  "totalPosts": 771,
+  "totalPosts": 772,
   "records": [
     {
       "date": "2026-11-16",
@@ -49,6 +49,13 @@
     }
   ],
   "posts": [
+    {
+      "date": "2026-12-26",
+      "count": 1,
+      "titles": [
+        "평택 감성 카페ㅣ송탄역 디저트 카페 종례 딸기 수플레"
+      ]
+    },
     {
       "date": "2026-12-25",
       "count": 2,
@@ -3438,6 +3445,11 @@
     }
   ],
   "postsList": [
+    {
+      "date": "2026-12-26",
+      "title": "평택 감성 카페ㅣ송탄역 디저트 카페 종례 딸기 수플레",
+      "link": "https://blog.naver.com/binifilm/224531584934"
+    },
     {
       "date": "2026-12-25",
       "title": "나트랑 깜란 맛집ㅣ비엔싼 해산물 레스토랑 무료 픽업, 솔직 후기",

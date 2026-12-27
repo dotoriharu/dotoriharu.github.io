@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "source": "binifilm",
-  "updatedAt": "2026-12-27T04:20:29+09:00",
+  "updatedAt": "2026-12-28T04:13:23+09:00",
   "blogOpenDate": "2025-04-14",
-  "totalPosts": 772,
+  "totalPosts": 773,
   "records": [
     {
       "date": "2026-11-16",
@@ -49,6 +49,13 @@
     }
   ],
   "posts": [
+    {
+      "date": "2026-12-27",
+      "count": 1,
+      "titles": [
+        "나트랑 시내 쇼핑ㅣ핀터 핫걸 무드 옷가게 나르시서스 NARCISSUS"
+      ]
+    },
     {
       "date": "2026-12-26",
       "count": 1,
@@ -3445,6 +3452,11 @@
     }
   ],
   "postsList": [
+    {
+      "date": "2026-12-27",
+      "title": "나트랑 시내 쇼핑ㅣ핀터 핫걸 무드 옷가게 나르시서스 NARCISSUS",
+      "link": "https://blog.naver.com/binifilm/224532879513"
+    },
     {
       "date": "2026-12-26",
       "title": "평택 감성 카페ㅣ송탄역 디저트 카페 종례 딸기 수플레",

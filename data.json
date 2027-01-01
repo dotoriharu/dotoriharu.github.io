@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "source": "binifilm",
-  "updatedAt": "2027-01-01T04:13:27+09:00",
+  "updatedAt": "2027-01-02T04:11:40+09:00",
   "blogOpenDate": "2025-04-14",
-  "totalPosts": 783,
+  "totalPosts": 786,
   "records": [
     {
       "date": "2026-11-16",
@@ -56,6 +56,15 @@
     }
   ],
   "posts": [
+    {
+      "date": "2027-01-01",
+      "count": 3,
+      "titles": [
+        "나트랑 포포토 POFOTO 후기ㅣ빈티지 네컷사진 소품 가격 위치",
+        "평택 브런치 카페ㅣ숲뷰 불멍 시숲 대추차 맛집 후기",
+        "피자스쿨 꿀조합ㅣ고구마피자 치즈바이트+고구마무스 까르보불닭"
+      ]
+    },
     {
       "date": "2026-12-31",
       "count": 1,
@@ -3493,6 +3502,21 @@
     }
   ],
   "postsList": [
+    {
+      "date": "2027-01-01",
+      "title": "피자스쿨 꿀조합ㅣ고구마피자 치즈바이트+고구마무스 까르보불닭",
+      "link": "https://blog.naver.com/binifilm/224539743912"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "평택 브런치 카페ㅣ숲뷰 불멍 시숲 대추차 맛집 후기",
+      "link": "https://blog.naver.com/binifilm/224539566123"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "나트랑 포포토 POFOTO 후기ㅣ빈티지 네컷사진 소품 가격 위치",
+      "link": "https://blog.naver.com/binifilm/224539045372"
+    },
     {
       "date": "2026-12-31",
       "title": "천안 성성동 참치 맛집ㅣ윤참치 시그니처 코스 2인 후기",
